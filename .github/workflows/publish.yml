@@ -71,7 +71,7 @@ jobs:
 
     - uses: actions/setup-dotnet@v4
       with:
-        dotnet-version: '9.0'
+        dotnet-version: '11.0'
     - uses: actions/checkout@v4
     - name: "Checkout OUTPUT_REPO ${{ vars.OUTPUT_REPO }}"
       uses: actions/checkout@v4
