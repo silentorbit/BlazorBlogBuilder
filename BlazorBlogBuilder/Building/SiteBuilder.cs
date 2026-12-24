@@ -62,8 +62,8 @@ public class SiteBuilder
         //Try to find wwwroot when running in Visual Studio
         dir = asmPath.Parent;
         var testPath = dir.Path.Replace('\\', '/');
-        if (testPath.EndsWith("/bin/Debug/net9.0") ||
-            testPath.EndsWith("/bin/Release/net9.0"))
+        if (testPath.EndsWith("/bin/Debug/net11.0") ||
+            testPath.EndsWith("/bin/Release/net11.0"))
         {
             dir = dir.Parent.Parent.Parent.CombineDir("wwwroot");
             if (dir.Exists())

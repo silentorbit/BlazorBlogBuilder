@@ -1,7 +1,9 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
 	<PropertyGroup>
-		<TargetFramework>net9.0</TargetFramework>
+		<TargetFramework>net11.0</TargetFramework>
+		<!-- The consuming app provides blazor.web.js; avoids duplicate static web assets -->
+		<RequiresAspNetWebAssets>false</RequiresAspNetWebAssets>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
 		<RootNamespace>SilentOrbit.BlazorBlogBuilder</RootNamespace>
@@ -28,7 +30,7 @@
 	<ItemGroup>
 		<PackageReference Include="Markdig" Version="0.41.3" />
 		<PackageReference Include="SilentOrbit.SilentDisk" Version="0.9.0" />
-		<PackageReference Include="SixLabors.ImageSharp" Version="3.1.11" />
+		<PackageReference Include="SixLabors.ImageSharp" Version="3.2.1" />
 	</ItemGroup>
 
 </Project>
